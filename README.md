@@ -57,6 +57,3 @@ js/
 - Data persists in localStorage. Use the Reset button to clear everything.
 - File uploads are stored in localStorage and may be limited by browser storage quotas.
 
-## License
-
-Add your preferred license here.
