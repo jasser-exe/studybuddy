@@ -1,0 +1,30 @@
+body {
+  padding-top: 70px;
+  background: #f4f6f9;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.navbar {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn {
+  border-radius: 10px;
+}
+
+.progress {
+  height: 20px;
+  border-radius: 10px;
+}
+
+.file-item {
+  cursor: pointer;
+}
+.file-item:hover {
+  background: #eef;
+}
